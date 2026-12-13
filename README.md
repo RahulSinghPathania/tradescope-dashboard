@@ -12,7 +12,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-The app reads the CSV files from `data/` and opens at `http://localhost:8501`.
+The app reads CSVs from `data/` when available, or from the repository root, and opens at `http://localhost:8501`.
 
 ## Dashboard sections
 

@@ -36,6 +36,8 @@ def load_data(filename: str) -> pd.DataFrame:
     """Load a project dataset and parse its date column when present."""
     path = DATA_DIR / filename
     if not path.is_file():
+        path = DATA_DIR.parent / filename
+    if not path.is_file():
         raise FileNotFoundError(f"Dataset not found: {path}")
     frame = pd.read_csv(path, low_memory=False)
     if "date" in frame.columns:
